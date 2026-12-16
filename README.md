@@ -2,7 +2,7 @@
 
 I study computer engineering at Queen's University and graduate in April 2027. I'm looking for new-grad engineering roles starting in May 2027.
 
-[olivermorrow.com](https://olivermorrow.com/) · [Résumé](https://olivermorrow.com/Oliver-Morrow-Resume.pdf) · [Writing](https://olivermorrow.com/blog/) · [Email me](mailto:oliver@olivermorrow.com)
+[olivermorrow.com](https://olivermorrow.com/) - [Résumé](https://olivermorrow.com/Oliver-Morrow-Resume.pdf) - [Writing](https://olivermorrow.com/blog/) - [Email me](mailto:oliver@olivermorrow.com)
 
 During my [Data & AI co-op at Sanofi](https://olivermorrow.com/work/sanofi), I shipped an LLM agent that writes project updates into ServiceNow. I built a test suite from about 50 real updates and used it to catch cases where the agent accepted ambiguous requests instead of rejecting them.
 
