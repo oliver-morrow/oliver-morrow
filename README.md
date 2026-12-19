@@ -1,6 +1,6 @@
 # Hey! I'm Oliver
 
-I'm a computer engineering student at Queen's University. I like building things for the web, messing around with my home servers, and occasionally [writing about it](https://olivermorrow.com/blog/).
+I'm a computer engineering student at Queen's University in Kingston, Ontario.
 
 Right now, I'm working on a job scheduler for a small computing cluster with my capstone team. We're trying to figure out how much CPU energy we can save without missing job deadlines.
 
