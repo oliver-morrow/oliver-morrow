@@ -11,8 +11,8 @@ Right now, I'm working on a job scheduler for a small computing cluster with my 
 - **[PageScript](https://github.com/oliver-morrow/pagescript)** — An experiment in giving coding agents a more compact way to write web pages. You can [play around with it here](https://pagescript.olivermorrow.com/).
 - **[My home server](https://olivermorrow.com/blog/posts/home-server/)** — A three-node Proxmox cluster running HomeKit Secure Video and Pi-hole. I wrote about what happens when I pull a node offline.
 
-[More projects](https://olivermorrow.com/projects) · [Writing](https://olivermorrow.com/blog/)
+[More projects](https://olivermorrow.com/projects) - [Writing](https://olivermorrow.com/blog/)
 
 I'm graduating in April 2027 and looking for new-grad engineering roles starting in May.
 
-[Website](https://olivermorrow.com/) · [Résumé](https://olivermorrow.com/Oliver-Morrow-Resume.pdf) · [Email me](mailto:oliver@olivermorrow.com)
+[Website](https://olivermorrow.com/) - [Résumé](https://olivermorrow.com/Oliver-Morrow-Resume.pdf) - [Email me](mailto:oliver@olivermorrow.com)
