@@ -1,20 +1,18 @@
-# Hey! I'm Oliver 👋
+# Hey! I'm Oliver
 
-I study computer engineering at Queen's University and graduate in April 2027. I'm looking for new-grad engineering roles starting in May 2027.
+I'm a computer engineering student at Queen's University. I like building things for the web, messing around with my home servers, and occasionally [writing about it](https://olivermorrow.com/blog/).
 
-[olivermorrow.com](https://olivermorrow.com/) - [Résumé](https://olivermorrow.com/Oliver-Morrow-Resume.pdf) - [Writing](https://olivermorrow.com/blog/) - [Email me](mailto:oliver@olivermorrow.com)
+Right now, I'm working on a job scheduler for a small computing cluster with my capstone team. We're trying to figure out how much CPU energy we can save without missing job deadlines.
 
-During my [Data & AI co-op at Sanofi](https://olivermorrow.com/work/sanofi), I shipped an LLM agent that writes project updates into ServiceNow. I built a test suite from about 50 real updates and used it to catch cases where the agent accepted ambiguous requests instead of rejecting them.
+## Some things I've built
 
-For my capstone, my team and I are building a job scheduler for a small computing cluster. We're testing whether we can use less CPU energy while still meeting job deadlines.
+- **[wordfor.fyi](https://wordfor.fyi/)** — A reverse dictionary for when you know what something means but can't remember the word. I built a tiny platformer into the [definition of coyote time](https://wordfor.fyi/word/coyote-time) so you can try jumping a little too late.
+- **[TTC elevator alert archive](https://ttc.toronnoh.ca/)** — The TTC only shows active elevator and escalator alerts. I wanted to know how long things actually stay broken, so I started [saving them every minute](https://github.com/oliver-morrow/ttc-elevator-tracker).
+- **[PageScript](https://github.com/oliver-morrow/pagescript)** — An experiment in giving coding agents a more compact way to write web pages. You can [play around with it here](https://pagescript.olivermorrow.com/).
+- **[My home server](https://olivermorrow.com/blog/posts/home-server/)** — A three-node Proxmox cluster running HomeKit Secure Video and Pi-hole. I wrote about what happens when I pull a node offline.
 
-## Projects
+[More projects](https://olivermorrow.com/projects) · [Writing](https://olivermorrow.com/blog/)
 
-- **[wordfor.fyi](https://wordfor.fyi/)** is a reverse dictionary for software and everyday words. I built a tiny platformer into the [definition of coyote time](https://wordfor.fyi/word/coyote-time) so you can try jumping a little too late.
-- **[TTC elevator alert archive](https://ttc.toronnoh.ca/)** tracks how long elevators and escalators are out of service. The TTC only lists active alerts, so I wrote a [Cloudflare Worker](https://github.com/oliver-morrow/ttc-elevator-tracker) to check the feed every minute and keep a history.
-- **[PageScript](https://github.com/oliver-morrow/pagescript)** is a compact format I designed for coding agents to write web pages. The [Rust compiler](https://olivermorrow.com/blog/posts/building-pagescript/) runs in your browser through WebAssembly. [Try the playground](https://pagescript.olivermorrow.com/)
-- **[My Proxmox cluster](https://olivermorrow.com/blog/posts/home-server/)** runs HomeKit Secure Video and Pi-hole across three nodes. When I took one node offline, both services came back in about 118 seconds.
+I'm graduating in April 2027 and looking for new-grad engineering roles starting in May.
 
-At Queen's I also wrote the A* routing and OpenCV lane detection code for [Quaxi](https://olivermorrow.com/projects/quaxi), our self-driving car, and built the drawing tools for [Noteworthy](https://github.com/oliver-morrow/Noteworthy), a shared whiteboard in C++ and Qt.
-
-[More projects](https://olivermorrow.com/projects)
+[Website](https://olivermorrow.com/) · [Résumé](https://olivermorrow.com/Oliver-Morrow-Resume.pdf) · [Email me](mailto:oliver@olivermorrow.com)
